@@ -70,11 +70,13 @@ body{
 
 #shop-now{
     width: 100px;
+    height: 30px;
     border-radius: 10px;
     background: var(--accent);
     color: var(--muted);
     border: none;
     margin-bottom: 9px;
+    padding: 8px;
 }
 
 .hero{
