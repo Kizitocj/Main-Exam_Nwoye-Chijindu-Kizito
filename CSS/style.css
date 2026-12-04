@@ -57,10 +57,14 @@ body{
     gap: 30px;
 }
 
-.navs li a{
-    list-style: none;
+.navs a{
     text-decoration: none;
     color: var(--muted);
+
+}
+
+.navs li{
+    list-style: none;
 
 }
 
